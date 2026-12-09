@@ -3,9 +3,7 @@
 **Développeuse Full Stack** · TypeScript · React · Node.js · PostgreSQL
 
 Développeuse Full Stack, je suis référente technique et responsable du développement d'une plateforme SaaS B2B en production chez ASD Group. J'interviens sur tout le cycle de vie de l'application : conception, développement, sécurité, déploiement et suivi. J'aime particulièrement reprendre le code existant pour le rendre plus fiable, plus sûr et plus simple à faire évoluer.
-
 Ma façon de travailler : comprendre le problème avant d'écrire du code, vérifier plutôt que supposer, ne rien livrer sans l'avoir testé. J'utilise Claude Code au quotidien pour analyser, relire et tester plus vite, en gardant la main sur chaque décision.
-
 Mon parcours m'apporte deux atouts. Plus de 3 ans de mentorat chez OpenClassrooms m'ont appris à rendre la technique accessible et à défendre les bonnes pratiques, que ce soit avec les équipes métier ou avec des développeurs juniors. Issue du design graphique, j'apporte un vrai soin aux interfaces et à l'expérience utilisateur.
 
 ## Stack
